@@ -1,0 +1,21 @@
+
+body {
+font-family: Arial, sans-serif;
+margin:0;
+background:#0f172a;
+color:#e5e7eb;
+}
+header {
+padding:60px;
+text-align:center;
+background:#020617;
+}
+section {
+padding:40px 60px;
+}
+h1,h2 { color:#38bdf8; }
+footer {
+text-align:center;
+padding:20px;
+background:#020617;
+}
